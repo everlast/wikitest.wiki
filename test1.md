@@ -1,2 +1,2 @@
-*test page
-*yahoo!
+* test page
+* yahoo!
