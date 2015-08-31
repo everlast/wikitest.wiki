@@ -6,3 +6,5 @@ Welcome to the wikitest wiki!
 ```
 test
 ```
+
+* https://github.com/everlast/wikitest/wiki/test1
